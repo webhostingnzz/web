@@ -83,7 +83,7 @@ export const wordpressHostingPricing: PricingPageData = {
     {
       name: 'MWP Plus',
       image: IMG.img1,
-      features: ['3 Websites', 'Unlimited SSD Storage', 'Unlimited Bandwidth', 'Unlimited Mailbox', 'Free SSL', 'Free WordPress Cloning', 'WordPress Staging Site', 'On Demand Free Backups', '99.99% Uptime Guarantee'],
+      features: ['2 Websites', '70 GB SSD Storage', 'Unlimited Bandwidth', 'Unlimited Mailbox', 'Free SSL', 'Free WordPress Cloning', 'WordPress Staging Site', 'On Demand Free Backups', '99.99% Uptime Guarantee'],
       monthlyPrice: '9.99',
       annualPrice: '119.88',
       currency: 'NZ$',
@@ -92,7 +92,7 @@ export const wordpressHostingPricing: PricingPageData = {
     {
       name: 'MWP Pro',
       image: IMG.standard,
-      features: ['10 Websites', 'Unlimited SSD Storage', 'Unlimited Bandwidth', 'Unlimited Mailbox', 'Free SSL', 'Free WordPress Cloning', 'WordPress Staging Site', 'On Demand Free Backups', '99.99% Uptime Guarantee'],
+      features: ['3 Websites', 'Unlimited SSD Storage', 'Unlimited Bandwidth', 'Unlimited Mailbox', 'Free SSL', 'Free WordPress Cloning', 'WordPress Staging Site', 'On Demand Free Backups', '99.99% Uptime Guarantee'],
       monthlyPrice: '14.99',
       annualPrice: '179.88',
       currency: 'NZ$',
@@ -101,7 +101,7 @@ export const wordpressHostingPricing: PricingPageData = {
     {
       name: 'MWP Ultra',
       image: IMG.premium,
-      features: ['Unlimited Websites', 'Unlimited SSD Storage', 'Unlimited Bandwidth', 'Unlimited Mailbox', 'Free SSL', 'Free WordPress Cloning', 'WordPress Staging Site', 'On Demand Free Backups', '99.99% Uptime Guarantee'],
+      features: ['5 Websites', 'Unlimited SSD Storage', 'Unlimited Bandwidth', 'Unlimited Mailbox', 'Free SSL', 'Free WordPress Cloning', 'WordPress Staging Site', 'On Demand Free Backups', '99.99% Uptime Guarantee'],
       monthlyPrice: '19.99',
       annualPrice: '239.88',
       currency: 'NZ$',

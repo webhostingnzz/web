@@ -11851,3 +11851,10 @@ h1.whnz-blog-index-title {
 @media (max-width: 1366px) {
   footer .elementor-element-7cb84acd { margin-top: 28px !important; }
 }
+
+/* Footer copyright on wide screens: the footer columns now end with 25px of
+   padding (was 95px), so the -45px pull-up left no gap under the last link.
+   Use a small positive margin so there is about 50px of space, as before. */
+@media (min-width: 1367px) {
+  footer .elementor-element-7cb84acd { margin-top: 5px !important; }
+}

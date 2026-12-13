@@ -1,0 +1,25 @@
+# Webhosting NZ
+
+> Webhosting NZ is a New Zealand web hosting company. It sells shared web hosting, managed WordPress hosting, website builder hosting, VPS hosting, cloud servers, domain registration and business email hosting, with plans from NZD $4.49 per month and 24/7 support.
+
+## Hosting and services
+- [Web hosting](https://webhosting.co.nz/web-hosting/): SSD shared hosting plans (Essentials, Growth, Premium, Elite)
+- [Small business web hosting](https://webhosting.co.nz/small-business-web-hosting-nz/): hosting for NZ small businesses
+- [WordPress hosting](https://webhosting.co.nz/wordpress-hosting/): managed WordPress hosting
+- [Website builder hosting](https://webhosting.co.nz/website-builder-hosting/): drag-and-drop site builder plans
+- [VPS hosting](https://webhosting.co.nz/vps-hosting/): SSD virtual servers
+- [Cloud servers](https://webhosting.co.nz/cloud-servers/): managed cloud servers
+- [Domains](https://webhosting.co.nz/domain/): NZ and global domain registration
+- [Business email hosting](https://webhosting.co.nz/business-email-hosting/)
+- [Web design service](https://webhosting.co.nz/web-design-service/)
+
+## Free tools
+- [Website speed tester](https://webhosting.co.nz/website-speed-tester/)
+- [Google review QR code generator](https://webhosting.co.nz/free-google-review-qr-code-generator/)
+
+## Company and guides
+- [About](https://webhosting.co.nz/about/)
+- [Contact](https://webhosting.co.nz/contact/)
+- [Blog](https://webhosting.co.nz/blog/): guides on hosting, domains and building a website in NZ
+- [Terms and conditions](https://webhosting.co.nz/terms-and-conditions/)
+- [Privacy policy](https://webhosting.co.nz/privacy-policy/)

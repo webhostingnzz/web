@@ -100,6 +100,7 @@ export function getProductSchema(plans: { name: string; monthlyPrice: string; fe
     '@type': 'Product',
     name: `${plan.name} — ${SITE_NAME}`,
     description: (plan.features || []).join(', ') || undefined,
+    image: [LOGO_URL],
     brand: { '@type': 'Brand', name: SITE_NAME },
     offers: {
       '@type': 'Offer',

@@ -67,6 +67,29 @@ function slugify(text: string): string {
 
 // Post bodies sometimes point images at webhosting.co.nz/wp-content/uploads,
 // which does not exist on this site (the files live on the blog host).
+// Posts link to follow-up articles that were planned but never published.
+// Point the ones that have a matching page at it; otherwise drop the link
+// and keep the words, so visitors and crawlers never hit a 404.
+const DEAD_POST_REDIRECTS: Record<string, string | null> = {
+  'business-email-hosting-nz': '/business-email-hosting/',
+  'speed-up-wordpress-nz-core-web-vitals': '/wordpress-hosting/',
+  'free-ssl-certificate-nz-https': null,
+  'nz-website-legal-checklist': null,
+  'woocommerce-vs-shopify-nz': null,
+  'wordpress-security-nz-small-business': null,
+};
+
+function fixDeadPostLinks(html: string): string {
+  return html.replace(
+    /<a\b[^>]*?href="(?:https?:\/\/(?:www\.)?(?:blog\.)?webhosting\.co\.nz)?\/([a-z0-9-]+)\/?"[^>]*>([\s\S]*?)<\/a>/g,
+    (full, slug: string, inner: string) => {
+      if (!(slug in DEAD_POST_REDIRECTS)) return full;
+      const to = DEAD_POST_REDIRECTS[slug];
+      return to ? `<a href="${to}">${inner}</a>` : inner;
+    }
+  );
+}
+
 function fixImageHosts(html: string): string {
   return html.replace(
     /https?:\/\/(?:www\.)?webhosting\.co\.nz\/wp-content\/uploads\//g,
@@ -123,7 +146,7 @@ function transformPost(raw: any): BlogPost {
     }
   }
 
-  const { html: contentWithIds, toc } = addHeadingIds(fixImageHosts(raw.content?.rendered || ''));
+  const { html: contentWithIds, toc } = addHeadingIds(fixDeadPostLinks(fixImageHosts(raw.content?.rendered || '')));
 
   return {
     slug: raw.slug,

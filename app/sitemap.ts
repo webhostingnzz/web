@@ -28,7 +28,7 @@ const STATIC_ROUTES: { path: string; changeFrequency: MetadataRoute.Sitemap[numb
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticEntries: MetadataRoute.Sitemap = STATIC_ROUTES.map((route) => ({
-    url: `${BASE_URL}${route.path}`,
+    url: route.path === '/' ? `${BASE_URL}/` : `${BASE_URL}${route.path}/`,
     changeFrequency: route.changeFrequency,
     priority: route.priority,
   }));
@@ -40,7 +40,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   try {
     const posts = await getAllPosts();
     blogEntries = posts.map((post) => ({
-      url: `${BASE_URL}/${post.slug}`,
+      url: `${BASE_URL}/${post.slug}/`,
       lastModified: new Date(post.modified || post.date),
       changeFrequency: 'monthly',
       priority: 0.6,

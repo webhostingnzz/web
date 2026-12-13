@@ -65,6 +65,15 @@ function slugify(text: string): string {
   return s || 'section';
 }
 
+// Post bodies sometimes point images at webhosting.co.nz/wp-content/uploads,
+// which does not exist on this site (the files live on the blog host).
+function fixImageHosts(html: string): string {
+  return html.replace(
+    /https?:\/\/(?:www\.)?webhosting\.co\.nz\/wp-content\/uploads\//g,
+    'https://blog.webhosting.co.nz/wp-content/uploads/'
+  );
+}
+
 function addHeadingIds(html: string): { html: string; toc: TocItem[] } {
   const toc: TocItem[] = [];
   const usedIds: Record<string, number> = {};
@@ -114,7 +123,7 @@ function transformPost(raw: any): BlogPost {
     }
   }
 
-  const { html: contentWithIds, toc } = addHeadingIds(raw.content?.rendered || '');
+  const { html: contentWithIds, toc } = addHeadingIds(fixImageHosts(raw.content?.rendered || ''));
 
   return {
     slug: raw.slug,

@@ -353,12 +353,15 @@ export async function POST(req: NextRequest) {
         }
 
         if (answer.trim()) {
+          // Telegram allows 4096 characters per message: send the whole answer, and only trim a very long one
+          const full = answer.trim();
+          const forTelegram = full.length > 3600 ? `${full.slice(0, 3600)} ...(shortened for Telegram, the visitor saw the full answer)` : full;
           await addMessage(session.id, 'assistant', answer.trim());
           await tgIn;
           await tgSend(
             threadId
-              ? `🤖 AI: ${answer.trim().slice(0, 700)}\n\n(type here to take over)`
-              : `🤖 AI → #${session.short_id}: ${answer.trim().slice(0, 700)}\n\n(reply to this to take over)`,
+              ? `🤖 AI: ${forTelegram}\n\n(type here to take over)`
+              : `🤖 AI → #${session.short_id}: ${forTelegram}\n\n(reply to this to take over)`,
             { threadId }
           );
         } else {

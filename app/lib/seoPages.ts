@@ -33,7 +33,7 @@ export const SEO_PAGES: SeoPageDefault[] = [
     fallbackDescription: 'Build your website easily with our website builder hosting. Drag-and-drop tools, SEO features, free SSL, backups, CDN, and fast NZ hosting. Start today.' },
   { slug: 'business-email-hosting', route: '/business-email-hosting', label: 'Business Email',
     fallbackTitle: 'Business Email Hosting NZ | Secure Business Mail',
-    fallbackDescription: 'Upgrade your brand with professional business email hosting in NZ. Secure, fast business mail starting at just $3.99/mo. Free old email migration. Order today!' },
+    fallbackDescription: 'Upgrade your brand with professional business email hosting in NZ. Secure, fast business mail starting at just $2.99/mo. Free old email migration. Order today!' },
   { slug: 'web-design-service', route: '/web-design-service', label: 'Web Design Service',
     fallbackTitle: 'Affordable Web Design Service | With 1 Year Free Hosting',
     fallbackDescription: 'We provide modern and clean web design service for affordable prices for businesses in New Zealand with free hosting included.' },
